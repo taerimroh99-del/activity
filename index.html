@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>어린이 활동지 생성기</title>
+<title>어린이 활동지 생성기 | 이름 쓰기·색칠 공부·미로 찾기 무료</title>
+<meta name="description" content="아이 이름 쓰기, 단어 따라 쓰기, 숫자 쓰기, 덧셈·뺄셈, 색칠 공부, 미로 찾기, 독서 기록지를 무료로 만들어 A4로 인쇄하는 어린이 활동지 생성기입니다." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
@@ -156,7 +157,7 @@
   }
   @media print{
     body{background:#fff;padding:0}
-    header.intro,.panel,.toast{display:none !important}
+    header.intro,.panel,.toast,.site-footer{display:none !important}
     .wrap{max-width:none;padding:0}
     .layout{display:block}
     .paper-wrap{max-width:none}
@@ -273,6 +274,11 @@
     </section>
   </div>
 </div>
+<footer class="site-footer" style="text-align:center;padding:8px 18px 36px;font-size:14px;color:var(--muted)">
+  <a href="guide.html" style="color:inherit">활동지 사용법</a>
+  <span aria-hidden="true"> · </span>
+  <a href="privacy.html" style="color:inherit">개인정보처리방침</a>
+</footer>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
